@@ -17,7 +17,7 @@ No keyword and no git needed. It works with games, apps, videos, or any other bu
 **With the skills CLI** (replace `nawarc`):
 
 ```bash
-npx skills add USERNAME/project-er
+npx skills add nawarc/project_er
 ```
 
 **In Claude or ChatGPT with Skills:** zip the `skills/project-er` folder and upload it.
