@@ -14,7 +14,7 @@ No keyword and no git needed. It works with games, apps, videos, or any other bu
 
 ## Install
 
-**With the skills CLI** (replace `USERNAME`):
+**With the skills CLI** (replace `nawarc`):
 
 ```bash
 npx skills add USERNAME/project-er
