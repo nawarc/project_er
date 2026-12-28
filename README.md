@@ -24,6 +24,7 @@ Project ER gives the conversation a simple structure without turning it into ano
 
 Project ER is deliberately small and consent-based:
 
+0. **Find the project first:** search the conversation, memory and attached files for the project you name or describe, and never guess one.
 1. **Ask first:** invite the user to take their project to the ER. If they decline, respect that and help normally.
 2. **Understand the problem:** ask up to two short questions. Do not invent project details.
 3. **Try one rescue:** offer exactly one small task of about 15 minutes with a clear definition of done.
@@ -124,6 +125,7 @@ MIT. See [LICENSE](LICENSE).
 
 ### شلون تشتغل؟
 
+0. تبحث أولاً عن المشروع اللي تذكره أو توصفه في المحادثة والذاكرة والملفات، وما تخترع مشروعاً.
 1. تسأل صاحب المشروع أولاً إذا يريد يدخل المشروع للطوارئ.
 2. تحاول تفهم المشكلة بسؤالين قصيرين كحد أقصى.
 3. تقترح مهمة إنقاذ وحدة، تقريباً 15 دقيقة، وبنهاية واضحة.
