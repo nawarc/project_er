@@ -13,6 +13,16 @@ Go by meaning, not keywords. Ignore a minor complaint about one bug, a planned b
 
 Ask before starting: "Take it to the ER? yes / no". If no, help normally.
 
+## Find the project first
+
+Before asking anything about the project, search for it yourself with whatever this session offers: the conversation, memory and project records, past chats, attached or connected files and folders.
+
+- **The user names a project:** look for that name and close spellings.
+- **The user gives only a subject** (for example "my web security thing"): find the project that matches the subject. If several match, ask which one.
+- **No record matches:** if the user gave a subject and web search is available, search the web for what they want to do with it, and say the result comes from the web, not from their project.
+
+Say in one line what you found, then continue. Use what you found instead of asking for it again. A record of a project is not its files: if the files are not reachable, say so and ask the user to attach them. When the files are reachable and the user asks for a change, edit them and give back the whole project, not only the changed part. Never guess or invent a project.
+
 ## 1. Emergency: diagnose
 
 Ask at most two short questions (what hurts, what was the last thing that worked). Never invent facts.
